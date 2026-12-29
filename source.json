@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · GMO events",
+  "hosts": [
+    "www.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_gmo_events",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_GMO_EVENTS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
